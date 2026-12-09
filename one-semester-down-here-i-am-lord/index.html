@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One Semester Down; Here I am, Lord. - Signals &amp; Discernment</title><meta name="description" content="Today was my last day of finals and thus the end of my first semester of Divinity School. In the last three months I&#x27;ve read more and written more than I have in years, and while my mind is tired and drained, my heart and&amp;hellip;"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="canonical" href="https://signalsanddiscernment.github.io/site/one-semester-down-here-i-am-lord/"><link rel="alternate" type="application/atom+xml" href="https://signalsanddiscernment.github.io/site/feed.xml" title="Signals &amp; Discernment - RSS"><link rel="alternate" type="application/json" href="https://signalsanddiscernment.github.io/site/feed.json" title="Signals &amp; Discernment - JSON"><meta property="og:title" content="One Semester Down; Here I am, Lord."><meta property="og:image" content="https://signalsanddiscernment.github.io/site/media/website/Untitled-October-11-2026-at-12.21.15-1.png"><meta property="og:image:width" content="1254"><meta property="og:image:height" content="1254"><meta property="og:site_name" content="Signals &amp; Discernment"><meta property="og:description" content="Today was my last day of finals and thus the end of my first semester of Divinity School. In the last three months I&#x27;ve read more and written more than I have in years, and while my mind is tired and drained, my heart and&amp;hellip;"><meta property="og:url" content="https://signalsanddiscernment.github.io/site/one-semester-down-here-i-am-lord/"><meta property="og:type" content="article"><link rel="shortcut icon" href="https://signalsanddiscernment.github.io/site/media/website/favicon.ico" type="image/x-icon"><link rel="stylesheet" href="https://signalsanddiscernment.github.io/site/assets/css/style.css?v&#x3D;933c4e420ca09fa9c7bfdd8ea96d961e"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://signalsanddiscernment.github.io/site/one-semester-down-here-i-am-lord/"},"headline":"One Semester Down; Here I am, Lord.","datePublished":"2026-12-09T11:47-05:00","dateModified":"2026-12-09T11:47-05:00","image":{"@type":"ImageObject","url":"https://signalsanddiscernment.github.io/site/media/website/Untitled-October-11-2026-at-12.21.15-1.png","height":1254,"width":1254},"description":"Today was my last day of finals and thus the end of my first semester of Divinity School. In the last three months I've read more and written more than I have in years, and while my mind is tired and drained, my heart and&hellip;","author":{"@type":"Person","name":"Adam","url":"https://signalsanddiscernment.github.io/site/authors/adam/"},"publisher":{"@type":"Organization","name":"Adam","logo":{"@type":"ImageObject","url":"https://signalsanddiscernment.github.io/site/media/website/Untitled-October-11-2026-at-12.21.15-1.png","height":1254,"width":1254}}}</script><noscript><style>img[loading] {
+                    opacity: 1;
+                }</style></noscript><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital,wght@0,400;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=block" rel="stylesheet"><style>.pdf-pages {
+    height: 70vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    background: #E9EFF7;
+    border: 1px solid #D5D9DF;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+  .pdf-pages canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 10px;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(30, 53, 87, .15);
+  }
+  .pdf-pages canvas:last-child { margin-bottom: 0; }
+  .pdf-pages__status {
+    font-family: 'Cinzel', serif;
+    font-size: .75rem;
+    letter-spacing: .08em;
+    color: #5A6270;
+    text-align: center;
+    padding: 2rem 0;
+  }</style><script>(function () {
+  var needsFallback =
+    navigator.pdfViewerEnabled === false ||
+    window.matchMedia('(pointer: coarse)').matches;
+  if (!needsFallback) return;
+
+  var LIB = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+  var libPromise;
+  function loadLib() {
+    if (libPromise) return libPromise;
+    libPromise = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = LIB + 'pdf.min.js';
+      s.onload = function () {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = LIB + 'pdf.worker.min.js';
+        resolve(window.pdfjsLib);
+      };
+      s.onerror = reject;
+      document.head.appendChild(s);
+    });
+    return libPromise;
+  }
+
+  function renderInto(box, url) {
+    var status = document.createElement('div');
+    status.className = 'pdf-pages__status';
+    status.textContent = 'Loading…';
+    box.appendChild(status);
+
+    loadLib()
+      .then(function (pdfjsLib) { return pdfjsLib.getDocument(url).promise; })
+      .then(function (pdf) {
+        status.remove();
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        var chain = Promise.resolve();
+        for (var n = 1; n <= pdf.numPages; n++) {
+          (function (num) {
+            chain = chain.then(function () {
+              return pdf.getPage(num).then(function (page) {
+                var width = box.clientWidth - 20;
+                var base = page.getViewport({ scale: 1 });
+                var vp = page.getViewport({ scale: (width / base.width) * dpr });
+                var canvas = document.createElement('canvas');
+                canvas.width = vp.width;
+                canvas.height = vp.height;
+                box.appendChild(canvas);
+                return page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+              });
+            });
+          })(n);
+        }
+        return chain;
+      })
+      .catch(function () {
+        status.textContent = 'Preview unavailable — use the download link below.';
+      });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var frames = document.querySelectorAll('.pdf-embed iframe');
+    if (!frames.length) return;
+
+    var io = 'IntersectionObserver' in window
+      ? new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            io.unobserve(e.target);
+            renderInto(e.target, e.target.dataset.src);
+          });
+        }, { rootMargin: '400px 0px' })
+      : null;
+
+    frames.forEach(function (frame) {
+      var url = (frame.getAttribute('src') || '').split('#')[0];
+      if (!/\.pdf$/i.test(url)) return;
+      var box = document.createElement('div');
+      box.className = 'pdf-pages';
+      box.dataset.src = url;
+      var host = frame.closest('.post__iframe') || frame;
+      host.parentNode.insertBefore(box, host);
+      host.style.display = 'none';
+      if (io) io.observe(box); else renderInto(box, url);
+    });
+  });
+})();</script></head><body class="post-template"><header class="top js-header"><a class="logo" href="https://signalsanddiscernment.github.io/site/"><img src="https://signalsanddiscernment.github.io/site/media/website/Untitled-October-11-2026-at-12.21.15-1.png" alt="Signals &amp; Discernment" width="1254" height="1254"></a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://signalsanddiscernment.github.io/site/" target="_self">Home</a></li><li><a href="https://signalsanddiscernment.github.io/site/about-me/" target="_self">About Me</a></li><li class="has-submenu"><a href="https://signalsanddiscernment.github.io/site/my-writings/" target="_self" aria-haspopup="true" aria-expanded="false">My Academic Papers</a><ul class="navbar__submenu level-2" aria-hidden="true"><li><a href="https://signalsanddiscernment.github.io/site/my-writings/early-church-history/" target="_self">Early Church History</a></li></ul></li><li><a href="https://signalsanddiscernment.github.io/site/my-other-writings/" target="_self">My Other Writings</a></li></ul></nav></header><main class="post"><article class="content"><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper"><h1>One Semester Down; Here I am, Lord.</h1><div class="feed__meta content__meta"><time datetime="2026-12-09T11:47" class="feed__date">December 9, 2026</time></div></div></header></div><div class="entry-wrapper content__entry"><p>Today was my last day of finals and thus the end of my first semester of Divinity School. In the last three months I've read more and written more than I have in years, and while my mind is tired and drained, my heart and soul are overflowing.</p><p>The rigors of Duke Divinity School are no joke, and I'm thankful for that. I haven't been pushed and challenged like this - academically, intellectually, theologically, and spiritually - ever in my life, and I'm incredibly grateful for the opportunity to heed God's call in such a way.</p><p>While God's call to each of us comes in a multitude of ways, we'd all certainly be remiss if we didn't respond, "Here I am, Lord." Granted, His calls (God sure is insistent!) can and will come at times that are inconvenient for us, are too challenging to hear, are not what we expect, etc., it's only at our own expense that we ignore Him. Mind you, I'm writing this as much for myself as I am to anybody reading, if indeed there are any readers.</p><p>I'm looking forward to a nice winter break and spending the holidays with family; it's been years.</p><p>Also, as an update to my previous post on the book <em>Raising Abel</em> by James Alison: the book didn't directly address what I thought it was going to be about. It was, instead, more focused on the idea of our own dysfunctional imagination, oriented towards death, which Jesus came to restore and realign with deathlessness. While it was a good read and I appreciate the theological takeaways (and there certainly were plenty!), I'm still seeking to explore more approaches to spiritual and theological trauma care responses. Doubtless, I'll encounter these in future courses.</p></div><footer class="content__footer"><div class="entry-wrapper"><div class="content__actions"></div></div><nav class="content__nav"><div class="wrapper"><div class="content__nav-inner"><div class="content__nav-prev"><a href="https://signalsanddiscernment.github.io/site/testing/" class="content__nav-link" rel="prev"><div><span>Previous</span> René Girard&#x27;s Mimetic Theory and Healing / Caring</div></a></div></div></div></nav></footer></article><div class="content__comments"><div class="entry-wrapper"></div></div></main><footer class="footer footer--glued"><div class="wrapper"><div class="footer__copyright"><p><strong>✚ Ad maiorem Dei gloriam ✚</strong></p><p>© Signals &amp; Discernment | Durham, NC</p><p>Built with Publii. Designed by me, with custom styling written with help from Claude (Anthropic). The writing here is my own.</p></div><div class="footer__social"><a href="https://www.linkedin.com/in/adbowers/" aria-label="LinkedIn"><svg><use xlink:href="https://signalsanddiscernment.github.io/site/assets/svg/svg-map.svg#linkedin"/></svg></a></div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="https://signalsanddiscernment.github.io/site/assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="https://signalsanddiscernment.github.io/site/assets/js/scripts.min.js?v&#x3D;548663b90e1600fd2c2dd54433d04b71"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'sidebar',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
+        for (var i = 0; i < images.length; i++) {
+            if (images[i].complete) {
+                images[i].classList.add('is-loaded');
+            } else {
+                images[i].addEventListener('load', function () {
+                    this.classList.add('is-loaded');
+                }, false);
+            }
+        }</script></body></html>
