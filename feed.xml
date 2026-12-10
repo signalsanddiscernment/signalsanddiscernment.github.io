@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Signals &amp; Discernment</title>
-    <link href="https://signalsanddiscernment.github.io/site/feed.xml" rel="self" />
-    <link href="https://signalsanddiscernment.github.io/site" />
+    <link href="https://signalsanddiscernment.github.io/feed.xml" rel="self" />
+    <link href="https://signalsanddiscernment.github.io" />
     <updated>2026-12-09T11:47:24-05:00</updated>
     <author>
         <name>Adam</name>
     </author>
-    <id>https://signalsanddiscernment.github.io/site</id>
+    <id>https://signalsanddiscernment.github.io</id>
 
     <entry>
         <title>One Semester Down; Here I am, Lord.</title>
         <author>
             <name>Adam</name>
         </author>
-        <link href="https://signalsanddiscernment.github.io/site/one-semester-down-here-i-am-lord/"/>
-        <id>https://signalsanddiscernment.github.io/site/one-semester-down-here-i-am-lord/</id>
+        <link href="https://signalsanddiscernment.github.io/one-semester-down-here-i-am-lord/"/>
+        <id>https://signalsanddiscernment.github.io/one-semester-down-here-i-am-lord/</id>
 
         <updated>2026-12-09T11:47:24-05:00</updated>
             <summary type="html">
@@ -38,8 +38,8 @@
         <author>
             <name>Adam</name>
         </author>
-        <link href="https://signalsanddiscernment.github.io/site/testing/"/>
-        <id>https://signalsanddiscernment.github.io/site/testing/</id>
+        <link href="https://signalsanddiscernment.github.io/testing/"/>
+        <id>https://signalsanddiscernment.github.io/testing/</id>
 
         <updated>2026-10-09T11:41:40-04:00</updated>
             <summary type="html">
